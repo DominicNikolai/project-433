@@ -30,7 +30,6 @@ const onResize = () => {
 };
 onResize();
 
-
 window.addEventListener('resize', onResize);
 
 const clear = () => {
