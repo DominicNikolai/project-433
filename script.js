@@ -30,14 +30,9 @@ const onResize = () => {
 };
 onResize();
 
-/*--------------------
-Listeners
---------------------*/
+
 window.addEventListener('resize', onResize);
 
-/*--------------------
-Clear
---------------------*/
 const clear = () => {
   ctx.fillStyle = `rgba(0, 0, 0, ${o.shadow})`;
   ctx.fillRect(0, 0, o.radius, o.radius);
